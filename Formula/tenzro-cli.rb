@@ -7,7 +7,7 @@ class TenzroCli < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/tenzro/tenzro-cli/releases/download/v#{version}/tenzro-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_ARM64_MACOS"
+      sha256 "fbefd974fec2e95ca6cb951e9943e0766950359633426d2a878f6b86cdabccb5"
     else
       url "https://github.com/tenzro/tenzro-cli/releases/download/v#{version}/tenzro-cli-x86_64-apple-darwin.tar.gz"
       sha256 "PLACEHOLDER_SHA256_X64_MACOS"
