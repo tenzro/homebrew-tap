@@ -4,6 +4,10 @@ Official [Homebrew](https://brew.sh) tap for [Tenzro Network](https://tenzro.com
 
 ## Install
 
+Install [Tenzro Coder](https://coder.tenzro.xyz) with `brew install tenzro/tap/tenzro-coder`. Run `tenzro-coder doctor` to check the installation. Offline receipt verification also requires Node.js 20 or newer.
+
+### Network CLI
+
 ```bash
 brew tap tenzro/tap
 brew install tenzro-cli
@@ -19,6 +23,7 @@ brew install tenzro/tap/tenzro-cli
 
 | Formula | Description |
 |---------|-------------|
+| `tenzro-coder` | Terminal coding agent for Apple silicon, Intel Macs and Linux ARM64 or x64 |
 | `tenzro-cli` | CLI for Tenzro Network — wallets, agents, models, bridge, crypto, TEE, ZK |
 
 ## Links
